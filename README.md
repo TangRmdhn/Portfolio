@@ -11,7 +11,7 @@ Projects focused on modern AI applications using RAG, Agents, and LLMs.
 | **TrainHub** | An AI-powered sports planner application that generates personalized training schedules. | [View Repo](https://github.com/TangRmdhn/TrainHub) |
 | **My First RAG** | Implementation of Retrieval-Augmented Generation (RAG) for building context-aware AI applications. | [View Repo](https://github.com/TangRmdhn/MyFirstRAG) |
 | **Asisten Penilai Kode Otomatis** | An intelligent tool utilizing AI to automatically grade and analyze code assignments. | [View Repo](https://github.com/TangRmdhn/Asisten_Penilai_Kode_Otomatis) |
-| **What's In News** | A Data Science project analyzing news articles to extract classifications or trends. | [View Repo](https://github.com/TangRmdhn/WhatsInNews) |
+| **WhatsInNews** | **RAG-based web application** for news article summarization and interactive Q&A using LangChain and OpenAI LLM. | [View Repo](https://github.com/TangRmdhn/WhatsInNews) |
 
 ## 🧠 Deep Learning & Computer Vision
 
@@ -33,4 +33,4 @@ Projects focusing on classical ML algorithms, data analysis, and predictive mode
 | **Data Science & Deep Learning** | A comprehensive collection of exercises and foundational codes in Data Science and DL concepts. | [View Repo](https://github.com/TangRmdhn/Data-Science-Deep-Learning) |
 
 ---
-*Connect with me on [LinkedIn](linkedin.com/in/tang-ramadhan/) or check my other repositories!*
+Connect with me on [LinkedIn](https://www.linkedin.com/in/tang-ramadhan) or check my other repositories!*

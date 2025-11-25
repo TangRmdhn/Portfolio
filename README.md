@@ -1,42 +1,35 @@
-# Hi there, I'm Tang! 👋
+# Hi there, I'm Bintang Ramadhan! 👋
 
 Welcome to my project portfolio. Here is a collection of my work focusing on **Artificial Intelligence**, **Machine Learning**, and **Data Science**.
 
-## 🧠 Natural Language Processing (NLP) & LLMs
+## 🤖 Generative AI & Large Language Models (LLMs)
 
-Projects related to text analysis, language models, and recommendation systems.
-
-| Project Name | Description | Link |
-| :--- | :--- | :---: |
-| **My First RAG** | Implementation of Retrieval-Augmented Generation (RAG) for context-aware AI responses. | [View Repo](https://github.com/TangRmdhn/MyFirstRAG) |
-| **Sentiment Analysis** | Analyzing text data to determine sentiment polarity (positive/negative). | [View Repo](https://github.com/TangRmdhn/SentimentAnalysis) |
-| **What's In News** | News classification or analysis tool to extract insights from news articles. | [View Repo](https://github.com/TangRmdhn/WhatsInNews) |
-| **Anime Recommendation** | A recommendation system to suggest anime based on user preferences/data. | [View Repo](https://github.com/TangRmdhn/Anime-Recommendation) |
-
-## 👁️ Computer Vision
-
-Projects focusing on image classification and visual data processing.
+Projects focused on modern AI applications using RAG, Agents, and LLMs.
 
 | Project Name | Description | Link |
 | :--- | :--- | :---: |
-| **Flowers Classification** | Deep learning model to classify different types of flowers. | [View Repo](https://github.com/TangRmdhn/FlowersClassification) |
-| **CIFAR-10 Classification** | Image classification on the CIFAR-10 dataset using **MobileNetV2** architecture. | [View Repo](https://github.com/TangRmdhn/CIFAR-10-Image-Classification-using-MobileNetV2) |
+| **My First RAG** | Implementation of Retrieval-Augmented Generation (RAG) for building context-aware AI applications. | [View Repo](https://github.com/TangRmdhn/MyFirstRAG) |
+| **Asisten Penilai Kode Otomatis** | An intelligent tool utilizing AI to automatically grade and analyze code assignments. | [View Repo](https://github.com/TangRmdhn/Asisten_Penilai_Kode_Otomatis) |
 
-## 🛠️ Tools & Automation
+## 🧠 Deep Learning & Computer Vision
 
-Practical tools created to solve specific problems.
-
-| Project Name | Description | Link |
-| :--- | :--- | :---: |
-| **Asisten Penilai Kode Otomatis** | An automated tool to assist in grading code assignments efficiently. | [View Repo](https://github.com/TangRmdhn/Asisten_Penilai_Kode_Otomatis) |
-
-## 📚 Learning Journey
-
-Repositories documenting my learning process and coursework.
+Projects involving Neural Networks (CNNs) and visual data processing.
 
 | Project Name | Description | Link |
 | :--- | :--- | :---: |
-| **Data Science & Deep Learning** | A comprehensive collection of my experiments and exercises in Data Science. | [View Repo](https://github.com/TangRmdhn/Data-Science-Deep-Learning) |
+| **CIFAR-10 Classification** | Image classification on the CIFAR-10 dataset utilizing the **MobileNetV2** architecture. | [View Repo](https://github.com/TangRmdhn/CIFAR-10-Image-Classification-using-MobileNetV2) |
+| **Flowers Classification** | A Deep Learning model trained to recognize and classify various types of flowers. | [View Repo](https://github.com/TangRmdhn/FlowersClassification) |
+
+## 📊 Traditional AI, Machine Learning & Data Science
+
+Projects focusing on classical ML algorithms, data analysis, and predictive modeling.
+
+| Project Name | Description | Link |
+| :--- | :--- | :---: |
+| **Anime Recommendation** | A recommendation system built to suggest anime based on user preferences and similarity metrics. | [View Repo](https://github.com/TangRmdhn/Anime-Recommendation) |
+| **Sentiment Analysis** | NLP project to analyze text data and classify sentiments (Positive/Negative/Neutral). | [View Repo](https://github.com/TangRmdhn/SentimentAnalysis) |
+| **What's In News** | A Data Science project analyzing news articles to extract classifications or trends. | [View Repo](https://github.com/TangRmdhn/WhatsInNews) |
+| **Data Science & Deep Learning** | A comprehensive collection of exercises and foundational codes in Data Science and DL concepts. | [View Repo](https://github.com/TangRmdhn/Data-Science-Deep-Learning) |
 
 ---
-*Connect with me on [LinkedIn](LINK_LINKEDIN_LU_DISINI) or check my other repositories!*
+*Connect with me on [LinkedIn](linkedin.com/in/tang-ramadhan/) or check my other repositories!*
